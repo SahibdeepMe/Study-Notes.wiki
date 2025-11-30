@@ -16,5 +16,5 @@ Follow these steps for any code or content submissions:
 ### Step 1: Fork and Clone
 ```bash
 # Fork the repository on GitHub first!
-git clone [https://github.com/YOUR-USERNAME/Study-Notes.git](https://github.com/YOUR-USERNAME/Study-Notes.git)
+git clone [https://github.com/SahibdeepMe/Study-Notes.git](https://github.com/SahibdeepMe/Study-Notes.git)
 cd Study-Notes
