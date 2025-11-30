@@ -17,10 +17,15 @@ This roadmap outlines the planned future developments for the Study Notes Reposi
 ## Phase 3: Advanced Features (Long-Term)
 
 * **Local Storage Progress:** Use browser local storage to track a user's reading progress or mark chapters as 'completed'.
-* **Interactive Diagrams:** Integrate lightweight JavaScript libraries to make simple diagrams zoomable or annotateable directly within the notes. 
+* **Interactive Diagrams:** Integrate lightweight JavaScript libraries to make simple diagrams zoomable or annotateable directly within the notes.
 
-[Image of an interactive scientific diagram]
+---
 
+### Project Roadmap Visual Summary
+
+![Infographic summarizing the three phases of the Study Notes Repository roadmap.](https://i.postimg.cc/zBTz4hF1/Whats-App-Image-2025-11-30-at-10-35-03-5260cdb2.jpg)
+
+---
 
 ## How to Get Involved
 
